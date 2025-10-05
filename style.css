@@ -1,0 +1,109 @@
+.items{
+    display: flex;
+}
+.item-1 >img{
+    width: 250px;
+    height: 350px;
+    padding-top: 30px;
+    border-radius: 10px;
+}
+.item-1{
+    box-sizing: border-box;
+    padding-right: 30px;
+    padding-left: 70px;
+    transition: background-color 0.5s,transform 0.5s;
+}
+.item-2 >img{
+    width: 250px;
+    height: 350px;
+    padding-top: 30px;
+}
+.item-2{
+    box-sizing: border-box;
+    padding-right: 40px;
+    transition: background-color 0.5s,transform 0.5s;
+}
+.item-3 >img{
+    width: 250px;
+    height: 350px;
+    padding-top: 30px;
+}
+.item-3{
+    box-sizing: border-box;
+    padding-right: 40px;
+    transition: background-color 0.5s,transform 0.5s;
+}
+.item-4 >img{
+    width: 250px;
+    height: 350px;
+    padding-top: 30px;
+}
+.item-4{
+    box-sizing: border-box;
+    padding-right: 30px;
+    transition: background-color 0.5s,transform 0.5s;
+}
+.itemslist{
+    display: flex;
+}
+.item-5 >img{
+    width: 500px;
+    height: 300px;
+    padding-top: 30px;
+}
+.item-5{
+    box-sizing: border-box;
+    border-radius: 30px;
+    padding-right: 30px;
+    padding-left: 70px;
+    transition: background-color 0.5s,transform 0.5s;
+}
+.item-6 >img{
+    width: 500px;
+    height: 300px;
+    padding-top: 30px;
+}
+.item-6{
+    box-sizing: border-box;
+    border-radius: 30px;
+    padding-right: 30px;
+    padding-left: 70px;
+    transition: background-color 0.5s,transform 0.5s;
+}
+.item-1:hover
+{
+    background-color: aqua;
+  transform:translateY(-20px);
+}
+.item-2:hover
+{
+    background-color: wheat;
+  transform:translateY(-20px);
+}
+.item-3:hover
+{
+    background-color: wheat;
+  transform:translateY(-20px);
+}
+.item-4:hover
+{
+    background-color: wheat;
+  transform:translateY(-20px);
+}
+.item-5:hover
+{
+    background-color: wheat;
+  transform:translateY(-20px);
+}
+.item-6:hover
+{
+    background-color: aqua;
+  transform:translateY(-20px);
+}
+center:hover
+{
+    border-radius: 10px;
+  background-color: white;
+  transform:translateY(-20px);
+  transition: background-color 0.5s,transform 0.5s;
+}
